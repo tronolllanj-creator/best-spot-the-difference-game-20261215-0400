@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Twinlight - spot the forged differences</title>
+<style>
+  body {
+    margin: 0;
+    background-color: #1d130e;
+    color: #d2b48c;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  #status {
+    margin-top: 8px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #8b6f53;
+  }
+  canvas#game {
+    background: #0d0806;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8), 0 0 0 4px #3d2618;
+    border-radius: 4px;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Twinlight spot the difference game"></canvas>
+<div id="status">Loading Twinlight...</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
